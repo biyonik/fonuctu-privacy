@@ -1,6 +1,6 @@
 # Uçtu Uçtu Fon Uçtu · Gizlilik politikası
 
-Android oyunu **Uçtu Uçtu Fon Uçtu** için gizlilik politikası sitesi.
+Android oyunu **Uçtu Uçtu Fon Uçtu** (İngilizce adı **Up, Up & Away With It**) için gizlilik politikası sitesi.
 
 - Türkçe: https://biyonik.github.io/fonuctu-privacy/
 - English: https://biyonik.github.io/fonuctu-privacy/en/
